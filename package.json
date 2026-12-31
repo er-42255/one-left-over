@@ -1,0 +1,13 @@
+{
+  "name": "one-left-over",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "pull": "node src/pull.ts",
+    "build": "node src/build.ts",
+    "test": "node --test test/*.test.ts",
+    "serve": "node src/serve.ts"
+  },
+  "dependencies": { "@resvg/resvg-js": "^2.6.2" }
+}

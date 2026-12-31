@@ -1,0 +1,5 @@
+node_modules
+dist
+.try
+START_HERE.txt
+.env
